@@ -1835,7 +1835,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796094100,
+      "timestamp": 1796209145,
       "revision": 14
     },
     "f910435f-1c93-401d-b699-42bdfdcc9a54": {
@@ -1850,7 +1850,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796094107,
+      "timestamp": 1796209152,
       "revision": 14
     },
     "797e327e-232c-4e24-8dec-6de41dbeed97": {
@@ -1865,7 +1865,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796094111,
+      "timestamp": 1796209156,
       "revision": 14
     },
     "83d41e41-74b1-4908-ab72-31dea3160e15": {
@@ -1940,7 +1940,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796094104,
+      "timestamp": 1796209149,
       "revision": 14
     },
     "ea3d3a01-2876-4b6c-9934-5182c28f7ad3": {
@@ -1955,7 +1955,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796094115,
+      "timestamp": 1796209163,
       "revision": 14
     },
     "7070a7e5-7713-4574-9265-81d5d2d7a2cc": {
@@ -2030,7 +2030,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796094118,
+      "timestamp": 1796209167,
       "revision": 14
     },
     "3d7f9dc0-cdaa-4e93-adf9-ba03ed553c64": {
@@ -2182,18 +2182,78 @@
       "internal": true,
       "timestamp": 1796158472,
       "revision": 14
+    },
+    "aa42c15e-a212-4c25-a081-8ea83fea51a0": {
+      "title": "Руководитель группы привлечения",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796209160,
+      "revision": 14
+    },
+    "3e03953c-cb4e-4e23-a44e-d260c76aa1aa": {
+      "title": "Go-разработчик в команду Analytics Infrastructure",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796209171,
+      "revision": 14
+    },
+    "6e9a92bc-0659-4cb5-a021-5c905dd8ebf7": {
+      "title": "Старший Go-разработчик в команду Авито Услуг Bakers",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796209174,
+      "revision": 14
+    },
+    "a3a67eb0-7937-496a-95dd-b3e7c07696f2": {
+      "title": "Старший Go-разработчик в команду CRM Core",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796209182,
+      "revision": 14
     }
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-01T20:54:55.965271+00:00",
-    "cards": 136,
+    "at": "2026-12-02T10:59:42.057535+00:00",
+    "cards": 137,
     "sent": 0,
     "held": 1,
     "closed": 0,
     "errors": 1,
     "status": "PARTIAL",
-    "elapsed_seconds": 469,
+    "elapsed_seconds": 116,
     "cache_hits": 0
   }
 }
