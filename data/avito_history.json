@@ -2242,18 +2242,63 @@
       "internal": true,
       "timestamp": 1796209182,
       "revision": 14
+    },
+    "0d11f7ba-c5b0-4b9c-88e3-050cdf17ec7c": {
+      "title": "Старший менеджер по развитию новых регионов",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796229736,
+      "revision": 14
+    },
+    "341744b9-6c5a-46f8-be02-c489435d53b4": {
+      "title": "Старший менеджер по развитию клиентов",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796229740,
+      "revision": 14
+    },
+    "a3c66d56-e38c-4aed-af09-5c471c2d963c": {
+      "title": "Руководитель группы по сопровождению «Партнерский канал»",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796229744,
+      "revision": 14
     }
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-02T10:59:42.057535+00:00",
+    "at": "2026-12-02T16:42:28.249779+00:00",
     "cards": 137,
     "sent": 0,
     "held": 1,
     "closed": 0,
     "errors": 1,
     "status": "PARTIAL",
-    "elapsed_seconds": 116,
+    "elapsed_seconds": 99,
     "cache_hits": 0
   }
 }
