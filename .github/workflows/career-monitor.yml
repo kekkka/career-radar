@@ -76,7 +76,7 @@ jobs:
                   ]
               },
               "ВкусВилл": {
-                  "aliases": ["VkusVill", "ВкусВилл", "Вкус Вилл"],
+                  "aliases": ["VkusVill", "ВкусВилл", "Вкус Вилл", "ТехВилл", "TechVill", "Технологии Вкусвилл"],
                   "career": [
                       "https://vkusvill.ru/job/vacancys/"
                   ]
@@ -161,7 +161,8 @@ jobs:
           ]
 
           COMPANIES["ВкусВилл"]["career"] = [
-              "https://vkusvill.ru/job/office/"
+              "https://vkusvill.ru/job/office/",
+              "https://www.techvill.ru/vacancies"
           ]
 
           COMPANIES["START"]["career"] = [
@@ -314,6 +315,9 @@ jobs:
                       r"/job/vacancys/[^/]+\.html",
                       path
                   ))
+
+              if host in ("techvill.ru", "www.techvill.ru"):
+                  return bool(re.fullmatch(r"/vacancies/\d+", path))
 
               if host == "vacario.ru":
                   return bool(re.fullmatch(r"/(?:management|analytics|analysis|data|development|other)/[^/]+-\d+",path))
@@ -816,6 +820,9 @@ jobs:
           assert '<b>ЯНДЕКС</b>' in format_notification('Яндекс','Product Manager','A & B','POSSIBLE_MATCH','2 years',(2,['B2C'],[],False))
           assert 'ВНУТРЕННЯЯ ВАКАНСИЯ' in format_notification('Яндекс','Product Manager','A','POSSIBLE_MATCH','2 years',(2,[],[],False),'internal')
           assert parse_submission('/vacancy\nКомпания: Авито\nИсточник: internal\nДолжность: Product Manager\nСсылка: https://example.com/job\nОписание: Опыт от 2 лет')[4]=='POSSIBLE_MATCH'
+          assert is_vacancy('https://techvill.ru/vacancies/4299840')
+          assert is_vacancy('https://www.techvill.ru/vacancies/4299840')
+          assert not is_vacancy('https://techvill.ru/vacancies')
           assert is_vacancy('https://cian.huntflow.io/vacancy/product-manager')
           assert not is_vacancy('https://cian.huntflow.io/')
           assert not is_vacancy('https://other.huntflow.io/vacancy/product-manager')
