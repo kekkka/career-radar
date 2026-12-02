@@ -20,7 +20,6 @@ on:
         default: false
   schedule:
     - cron: '19,49 * * * *'
-    - cron: '29,59 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -41,7 +40,6 @@ jobs:
           LINKEDIN_RECORDS: ${{ inputs.linkedin_records }}
           LINKEDIN_ONLY: ${{ inputs.linkedin_only }}
           SEND_NOTIFICATIONS: ${{ github.event_name == 'schedule' || github.event_name == 'push' || inputs.send_notifications }}
-          COMMANDS_ONLY: ${{ github.event_name == 'push' || github.event.schedule == '29,59 * * * *' }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           AUTHORIZED_VACANCY_CHANNELS: ${{ vars.AUTHORIZED_VACANCY_CHANNELS }}
@@ -213,7 +211,7 @@ jobs:
           COMPANIES["Точка"]["aliases"].append("Точка Банк")
           # Public source registry: discovery is not proof of permission or coverage.
           # No LinkedIn scraping; use official email alerts or explicitly submitted vacancies.
-          COMPANIES={k:v for k,v in COMPANIES.items() if k in {'Яндекс','ВкусВилл','Dodo Brands','Авиасейлс','Циан'}}
+          COMPANIES={k:v for k,v in COMPANIES.items() if k in {'Яндекс','ВкусВилл','Dodo Brands','Т-Банк','Точка','Авиасейлс','Циан'}}
           CHANNELS = {
               'avito_career': 'Авито',
               'ya_jobs_pm': 'Яндекс',
@@ -614,6 +612,7 @@ jobs:
               if not isinstance(mid,int) or mid<=0: return None
               return (company,role,title,f'https://t.me/{channel}/{mid}',state,evidence,priority(title,body),'telegram')
           def receive_submissions():
+              global send_errors
               if not send_enabled: return
               chat=os.environ.get('TELEGRAM_CHAT_ID','')
               if not chat.isdigit(): print('SUBMISSIONS: private owner chat required'); return
@@ -645,7 +644,7 @@ jobs:
                   print('SUBMISSIONS CHECKED:',len(updates))
               except Exception as e:
                   print('SUBMISSION ERROR:',type(e).__name__)
-                  raise SystemExit('Telegram intake failed') from None
+                  send_errors+=1  # Do not stop public-source scanning on Telegram failure.
 
           from datetime import datetime, timezone
           from zoneinfo import ZoneInfo
@@ -824,7 +823,7 @@ jobs:
           saved_channels=AUTHORIZED_CHANNELS.copy()
           AUTHORIZED_CHANNELS.add('ya_jobs_pm')
           sample={'chat':{'type':'channel','username':'ya_jobs_pm'},'message_id':123,'date':int(time.time()),'text':'Менеджер продукта B2C\nОпыт от 2 лет'}
-          assert set(COMPANIES)=={'Яндекс','ВкусВилл','Dodo Brands','Авиасейлс','Циан'}
+          assert set(COMPANIES)=={'Яндекс','ВкусВилл','Dodo Brands','Т-Банк','Точка','Авиасейлс','Циан'}
           assert parse_channel_post(sample)[0]=='Яндекс'
           assert parse_channel_post(sample)[4]=='POSSIBLE_MATCH'
           assert parse_channel_post(dict(sample,text='Senior Product Manager\nОпыт от 2 лет')) is None
@@ -841,20 +840,17 @@ jobs:
               raise SystemExit(0)
           if not linkedin_only: receive_submissions()
           manual_scan=send_enabled and bool(history.get('manual_scan_requested'))
-          if manual_scan:
-              # Same serialized job, no additional GitHub token or competing history writer.
+          avito_failed=False
+          if not linkedin_only:
+              # Avito and the other employers are checked in the same scheduled pass.
               import textwrap
               avito_path=Path('.github/workflows/avito-monitor.yml')
               src=avito_path.read_text().split("python3 -u - <<'PY'\n",1)[1].split('\n          PY',1)[0]
               try:
                   exec(compile(textwrap.dedent(src),str(avito_path),'exec'),{'__name__':'__main__'})
               except (Exception,SystemExit) as e:
-                  print('MANUAL AVITO SCAN FAILED:',type(e).__name__)
-                  send_errors+=1
-          if os.getenv('COMMANDS_ONLY','').lower()=='true' and not manual_scan:
-              print('COMMAND POLL COMPLETED; no site scan')
-              if send_errors: raise SystemExit(1)
-              raise SystemExit(0)
+                  print('AVITO SCAN FAILED:',type(e).__name__)
+                  avito_failed=True
           # These employers are optional: no periodic site/RSS scanning, but verified inbound submissions remain accepted.
           OPTIONAL_EMPLOYERS=set()
           for company,config in ({} if linkedin_only else COMPANIES).items():
@@ -888,7 +884,7 @@ jobs:
                   print('COVERAGE:',company,'OPTIONAL / INBOUND ONLY'); continue
               rows=[r for r in reports if r[0]==company]
               print('COVERAGE:',company,'sources',len(rows),'cards',sum(r[2] for r in rows),'errors',sum(r[4] for r in rows))
-          print('COVERAGE: Авито separate workflow; channel intake if authorized')
+          print('COVERAGE: Авито checked in same pass; see Avito diagnostics')
           print('LINKEDIN: paused')
           print('INTERNAL: authorized submission only; private portal coverage not established')
           print('NOTIFICATION ERRORS:', send_errors)
@@ -911,16 +907,21 @@ jobs:
               stats['duplicates']+=duplicates
               stats['retries']+=retry_stats['retries']
               stats['latest_health']=health
+              stats['expected_employers']=sorted(COMPANIES)
+              stats['last_scan_at']=now.isoformat()
               stats['page_cache_hits']=get_page.cache_info().hits
               stats['elapsed_seconds']=round(time.monotonic()-scan_started)
               stats['outcomes']={status:sum(v==status for v in outcomes.values()) for status in ('POSSIBLE_MATCH','UNKNOWN','REVIEW_3_PLUS','CLOSED')}
               stats['avito']=read_avito_diagnostics()
+              if avito_failed:
+                  stats['avito']=dict(stats['avito'],status='ERROR',errors=max(1,stats['avito'].get('errors',0)))
+              scan_partial=avito_failed or stats['avito'].get('status')!='CARDS_FOUND' or not health or any(s!='CARDS_FOUND' for s in health.values())
               if manual_scan:
                   from radar_commands import command_reply, command_keyboard
                   history.pop('manual_scan_requested',None)
                   save_history()
                   try:
-                      telegram_api('sendMessage',{'chat_id':os.environ['TELEGRAM_CHAT_ID'],'text':('Внеплановый поиск завершён. Есть ошибки проверки.\n\n' if send_errors else 'Внеплановый поиск завершён.\n\n')+command_reply('/status',history,stats['avito']),'reply_markup':command_keyboard()})
+                      telegram_api('sendMessage',{'chat_id':os.environ['TELEGRAM_CHAT_ID'],'text':('Внеплановый поиск завершён. Есть ошибки проверки.\n\n' if send_errors or scan_partial else 'Внеплановый поиск завершён.\n\n')+command_reply('/status',history,stats['avito']),'reply_markup':command_keyboard()})
                   except Exception as e:
                       send_errors+=1; print('MANUAL REPORT ERROR:',type(e).__name__)
 
@@ -933,7 +934,7 @@ jobs:
               save_history()
           print('PAGE CACHE HITS:',get_page.cache_info().hits)
           print('DIAGNOSTICS COMPLETED')
-          if send_errors: raise SystemExit(1)
+          if send_errors or avito_failed: raise SystemExit(1)
           PY
       - name: Save public vacancy history
         if: always() && (github.event_name == 'schedule' || github.event_name == 'push' || inputs.send_notifications)
