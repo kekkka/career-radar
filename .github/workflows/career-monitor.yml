@@ -845,8 +845,8 @@ jobs:
               # Avito and the other employers are checked in the same scheduled pass.
               import textwrap
               avito_path=Path('.github/workflows/avito-monitor.yml')
-              src=avito_path.read_text().split("python3 -u - <<'PY'\n",1)[1].split('\n          PY',1)[0]
               try:
+                  src=avito_path.read_text().split("python3 -u - <<'PY'\n",1)[1].split('\n          PY',1)[0]
                   exec(compile(textwrap.dedent(src),str(avito_path),'exec'),{'__name__':'__main__'})
               except (Exception,SystemExit) as e:
                   print('AVITO SCAN FAILED:',type(e).__name__)
