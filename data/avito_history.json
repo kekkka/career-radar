@@ -2317,18 +2317,63 @@
       "internal": true,
       "timestamp": 1796304907,
       "revision": 14
+    },
+    "103d4946-27f0-446c-aab8-b399d5104786": {
+      "title": "Менеджер по привлечению и удержанию клиентов",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796378100,
+      "revision": 14
+    },
+    "08de99a6-c4a4-4917-8b19-3b2c46fe30d9": {
+      "title": "Технический менеджер продукта",
+      "role": "Product Manager",
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796378108,
+      "revision": 14
+    },
+    "120ca10b-782d-4f01-8705-f825eedb028d": {
+      "title": "Руководитель продуктового юнита Авито Товаров",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796378113,
+      "revision": 14
     }
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-03T18:44:22.340009+00:00",
-    "cards": 138,
+    "at": "2026-12-04T09:55:13.219497+00:00",
+    "cards": 140,
     "sent": 0,
-    "held": 1,
+    "held": 2,
     "closed": 0,
     "errors": 1,
     "status": "PARTIAL",
-    "elapsed_seconds": 106,
+    "elapsed_seconds": 117,
     "cache_hits": 0
   }
 }
