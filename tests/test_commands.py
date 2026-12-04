@@ -4,7 +4,7 @@ from radar_commands import command_reply,command_keyboard
 class CommandsTests(unittest.TestCase):
     def test_start(self):
         self.assertIn('внеплановый поиск',command_reply('/start',{}))
-        self.assertIn('6 работодателям',command_reply('/start',{}))
+        self.assertIn('8 работодателям',command_reply('/start',{}))
     def test_status(self):
         msg=command_reply('/status',{'diagnostics':{'day':'2026-11-25','sent':3}}, {'cards':121,'sent':1})
         self.assertIn('2026-11-25',msg)
