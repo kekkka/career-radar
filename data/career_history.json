@@ -6,10 +6,10 @@
   "telegram_offset": 218597074,
   "diagnostics": {
     "day": "2026-12-06",
-    "runs": 3,
+    "runs": 4,
     "sent": 0,
     "duplicates": 0,
-    "retries": 0,
+    "retries": 3,
     "latest_health": {
       "\u042f\u043d\u0434\u0435\u043a\u0441 | career | ba7fd5246576": "CARDS_FOUND",
       "\u042f\u043d\u0434\u0435\u043a\u0441 | career | ac39334bb78d": "CARDS_FOUND",
@@ -25,7 +25,7 @@
       "\u0426\u0438\u0430\u043d | career | d7bbce0f762d": "CARDS_FOUND"
     },
     "page_cache_hits": 1,
-    "elapsed_seconds": 149,
+    "elapsed_seconds": 245,
     "outcomes": {
       "POSSIBLE_MATCH": 0,
       "UNKNOWN": 9,
@@ -33,16 +33,16 @@
       "CLOSED": 0
     },
     "avito": {
-      "at": "2026-12-06T08:42:28.212796+00:00",
+      "at": "2026-12-06T17:47:25.195098+00:00",
       "cards": 142,
       "sent": 0,
       "held": 2,
       "closed": 0,
       "errors": 1,
       "status": "PARTIAL",
-      "elapsed_seconds": 88,
+      "elapsed_seconds": 109,
       "cache_hits": 0
     }
   },
-  "daily_report_sent": "2026-11-29"
+  "daily_report_sent": "2026-12-06"
 }
