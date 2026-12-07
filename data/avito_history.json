@@ -2330,7 +2330,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796579232,
+      "timestamp": 1796679677,
       "revision": 14
     },
     "08de99a6-c4a4-4917-8b19-3b2c46fe30d9": {
@@ -2345,7 +2345,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796579241,
+      "timestamp": 1796679695,
       "revision": 14
     },
     "120ca10b-782d-4f01-8705-f825eedb028d": {
@@ -2360,7 +2360,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796579245,
+      "timestamp": 1796679699,
       "revision": 14
     },
     "5ed64d8a-219c-40aa-a745-cb1e6220e7c8": {
@@ -2407,18 +2407,108 @@
       "internal": true,
       "timestamp": 1796630069,
       "revision": 14
+    },
+    "06052d0d-c961-4c03-9df5-789e461a480d": {
+      "title": "Data Scientist в команду автомодерации",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796679665,
+      "revision": 14
+    },
+    "92306415-5eab-4c15-92bc-a961e5f5799f": {
+      "title": "Старший Data Scientist в команду Seller’s Agents",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796679669,
+      "revision": 14
+    },
+    "6a7416bc-340e-4f56-8f74-4ea0a71af551": {
+      "title": "Бизнес-партнер поддержки профессиональных пользователей",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796679673,
+      "revision": 14
+    },
+    "1380b15a-5ed9-443f-a2c6-55c7a918ef9b": {
+      "title": "Консультант по работе с реселлерами",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796679680,
+      "revision": 14
+    },
+    "24824024-24b8-4889-b23f-cf6b8b060f2f": {
+      "title": "Специалист по продажам Селект",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796679684,
+      "revision": 14
+    },
+    "d3ad0cae-cb1a-4b40-9556-4a42f97fd0c3": {
+      "title": "Младший менеджер по работе с ключевыми клиентами",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796679688,
+      "revision": 14
     }
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-07T07:55:14.151836+00:00",
-    "cards": 141,
+    "at": "2026-12-07T21:41:39.756342+00:00",
+    "cards": 142,
     "sent": 0,
     "held": 2,
     "closed": 0,
     "errors": 1,
     "status": "PARTIAL",
-    "elapsed_seconds": 464,
+    "elapsed_seconds": 119,
     "cache_hits": 0
   }
 }
