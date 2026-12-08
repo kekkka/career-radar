@@ -1,13 +1,16 @@
 {
   "sent": [
+    "0e23a4a4800fec4dfd2628d560db0cde777fd5ac360fc280e1fdd7e1dcaf550c",
     "2a9a064a054f156bdab5fe96a54a5f0f0e4165263f12eee89e233048783e04d6",
+    "aviasales:4379327",
+    "url:0e23a4a4800fec4dfd2628d560db0cde777fd5ac360fc280e1fdd7e1dcaf550c",
     "url:2a9a064a054f156bdab5fe96a54a5f0f0e4165263f12eee89e233048783e04d6"
   ],
   "telegram_offset": 218597074,
   "diagnostics": {
     "day": "2026-12-08",
-    "runs": 1,
-    "sent": 0,
+    "runs": 2,
+    "sent": 1,
     "duplicates": 0,
     "retries": 0,
     "latest_health": {
@@ -25,22 +28,22 @@
       "\u0426\u0438\u0430\u043d | career | d7bbce0f762d": "CARDS_FOUND"
     },
     "page_cache_hits": 3,
-    "elapsed_seconds": 152,
+    "elapsed_seconds": 178,
     "outcomes": {
-      "POSSIBLE_MATCH": 0,
+      "POSSIBLE_MATCH": 1,
       "UNKNOWN": 10,
       "REVIEW_3_PLUS": 14,
       "CLOSED": 0
     },
     "avito": {
-      "at": "2026-12-07T21:41:39.756342+00:00",
+      "at": "2026-12-08T07:31:50.584828+00:00",
       "cards": 142,
       "sent": 0,
       "held": 2,
       "closed": 0,
       "errors": 1,
       "status": "PARTIAL",
-      "elapsed_seconds": 119,
+      "elapsed_seconds": 86,
       "cache_hits": 0
     }
   },
