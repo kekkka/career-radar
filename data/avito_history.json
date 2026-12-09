@@ -2210,7 +2210,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796209171,
+      "timestamp": 1796842122,
       "revision": 14
     },
     "6e9a92bc-0659-4cb5-a021-5c905dd8ebf7": {
@@ -2225,7 +2225,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796209174,
+      "timestamp": 1796842130,
       "revision": 14
     },
     "a3a67eb0-7937-496a-95dd-b3e7c07696f2": {
@@ -2240,7 +2240,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796209182,
+      "timestamp": 1796842141,
       "revision": 14
     },
     "0d11f7ba-c5b0-4b9c-88e3-050cdf17ec7c": {
@@ -2514,7 +2514,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796715102,
+      "timestamp": 1796842104,
       "revision": 14
     },
     "6b9a12a9-25b6-4fb8-8fee-011f82758082": {
@@ -2529,7 +2529,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796715106,
+      "timestamp": 1796842111,
       "revision": 14
     },
     "8e11027b-f817-48c1-b3c9-1cb4fe74f52b": {
@@ -2625,18 +2625,153 @@
       "internal": true,
       "timestamp": 1796759314,
       "revision": 14
+    },
+    "159db7ab-9438-44e5-bee1-0257b60bd09c": {
+      "title": "Старший аналитик данных в команду Support LLM Eval",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796842093,
+      "revision": 14
+    },
+    "48f5736b-5820-4a66-816f-86bc6e5eb025": {
+      "title": "Старший BI-разработчик в команду Customer Support",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796842096,
+      "revision": 14
+    },
+    "613a7cdb-79d8-4523-b222-a07b1889991e": {
+      "title": "Старший аналитик в команду коммуникаций",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796842100,
+      "revision": 14
+    },
+    "b848a7d8-bcda-45c6-9783-75d8fe28ae57": {
+      "title": "Старший специалист по поиску персонала",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796842108,
+      "revision": 14
+    },
+    "7d341d37-ce08-456a-9093-b9f07bf3b793": {
+      "title": "Менеджер по работе с ключевыми клиентами «Транспортные услуги»",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796842115,
+      "revision": 14
+    },
+    "ba297157-054f-46a5-ae35-72529e499a93": {
+      "title": "Менеджер по развитию кредитных продаж",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796842119,
+      "revision": 14
+    },
+    "50173d5e-fe01-401d-aa21-e9930aee99c3": {
+      "title": "Старший Python/Go разработчик в команду InsideApps",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796842126,
+      "revision": 14
+    },
+    "8a897f8d-2b0d-446a-b8fb-0fa388a6fc15": {
+      "title": "Python-разработчик в команду Антифрода",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796842137,
+      "revision": 14
+    },
+    "4b2342ce-c0d0-40c5-9ef8-588467e209e0": {
+      "title": "Продакт-менеджер в команде биллинга",
+      "role": "Product Manager",
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1796842145,
+      "revision": 14
     }
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-09T04:40:58.406096+00:00",
-    "cards": 145,
+    "at": "2026-12-09T18:49:05.201201+00:00",
+    "cards": 150,
     "sent": 0,
-    "held": 2,
+    "held": 3,
     "closed": 0,
     "errors": 1,
     "status": "PARTIAL",
-    "elapsed_seconds": 109,
+    "elapsed_seconds": 122,
     "cache_hits": 0
   }
 }
