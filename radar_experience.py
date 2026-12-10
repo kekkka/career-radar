@@ -46,9 +46,56 @@ def explicit_duration_label(value):
     label=re.sub(r'\s+',' ',str(value or '')).strip().lower().replace('ё','е')
     if NO_EXPERIENCE.fullmatch(label):
         return 'POSSIBLE_MATCH','0 years'
-    if not LABEL.fullmatch(label):
+    match=LABEL.fullmatch(label)
+    if not match:
         return 'UNKNOWN','No reliable evidence'
-    return experience('опыт '+label)
+    n=match.group('n')
+    years=WORDS[n] if n in WORDS else float(n.replace(',','.'))
+    if match.group('unit').startswith(('месяц','month')): years/=12
+    prefix=label[:match.start('n')]
+    if years>2 or (years==2 and re.search(r'(?:(?<!не )более|свыше|(?<!не )больше|more than|over)\s*
+
+def header_experience(chunks, title):
+    """Use only exact experience labels near the actual vacancy heading."""
+    clean=[re.sub(r'\s+',' ',str(c)).strip().lower().replace('ё','е') for c in chunks if str(c).strip()]
+    title=re.sub(r'\s+',' ',title).strip().lower().replace('ё','е')
+    start=next((i for i,c in enumerate(clean) if c==title),None)
+    if start is None: return 'UNKNOWN','No verified heading'
+    found=[]
+    stop=min(start+13,len(clean))
+    for i in range(start+1,stop):
+        for width in range(1,min(3,stop-i)+1):
+            label=' '.join(clean[i:i+width])
+            if len(label)>75: continue
+            if not (HEADER.search(label) or NO_EXPERIENCE.fullmatch(label)): continue
+            result=explicit_duration_label(label)
+            if result[0]!='UNKNOWN': found.append(result)
+    return combine_experience(*found)
+
+def combine_experience(*results):
+    for state,evidence in results:
+        if state=='REVIEW_3_PLUS': return state,evidence
+    valid=[(state,evidence) for state,evidence in results if state=='POSSIBLE_MATCH']
+    if valid:
+        return max(valid,key=lambda x:float(x[1].split()[0]) if re.fullmatch(r'\d+(?:\.\d+)? years',x[1]) else -1)
+    return 'UNKNOWN','No reliable evidence'
+
+def requirements_text(chunks):
+    """Preserve bullet boundaries; exclude optional and benefits sections when identifiable."""
+    start=re.compile(r'^(?:мы\s+ждем,?\s+что\s+вы|что\s+мы\s+ждем|что\s+ожидаем|наши\s+ожидания|требования(?: к кандидату)?|что\s+нужно|requirements|what you bring|qualifications)\s*[:.!]?$')
+    end=re.compile(r'^(?:будет плюсом|будет преимуществом|бенефиты|условия|мы предлагаем|что мы предлагаем|узнать больше|nice to have|benefits|what we offer)')
+    cleaned=[re.sub(r'\s+',' ',str(c)).strip() for c in chunks if str(c).strip()]
+    for i,chunk in enumerate(cleaned):
+        if start.search(chunk.lower().replace('ё','е')):
+            selected=[]
+            for value in cleaned[i+1:]:
+                if end.search(value.lower().replace('ё','е')): break
+                selected.append(value)
+            if selected: return '\n'.join(selected)
+    return '\n'.join(cleaned)
+,prefix)):
+        return 'REVIEW_3_PLUS',match.group(0)
+    return 'POSSIBLE_MATCH',f'{years:g} years'
 
 def header_experience(chunks, title):
     """Use only exact experience labels near the actual vacancy heading."""
