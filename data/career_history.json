@@ -6,10 +6,10 @@
     "url:0e23a4a4800fec4dfd2628d560db0cde777fd5ac360fc280e1fdd7e1dcaf550c",
     "url:2a9a064a054f156bdab5fe96a54a5f0f0e4165263f12eee89e233048783e04d6"
   ],
-  "telegram_offset": 218597074,
+  "telegram_offset": 218597075,
   "diagnostics": {
     "day": "2026-12-10",
-    "runs": 1,
+    "runs": 2,
     "sent": 0,
     "duplicates": 0,
     "retries": 0,
@@ -21,29 +21,29 @@
       "\u0412\u043a\u0443\u0441\u0412\u0438\u043b\u043b | career | 80b81e78a271": "CARDS_FOUND",
       "Dodo Brands | career | 0d7f741ec106": "ERROR",
       "Dodo Brands | career | 75551ad5ce29": "NO_CARDS_UNVERIFIED",
-      "Dodo Brands | career | 01eeefc50259": "CARDS_FOUND",
+      "Dodo Brands | career | 01eeefc50259": "NO_CARDS_UNVERIFIED",
       "Dodo Brands | career | 53a8eef8acb0": "NO_CARDS_UNVERIFIED",
       "\u0410\u0432\u0438\u0430\u0441\u0435\u0439\u043b\u0441 | career | dd72c88f61d2": "CARDS_FOUND",
       "\u0426\u0438\u0430\u043d | career | e81987fc685f": "NO_CARDS_UNVERIFIED",
       "\u0426\u0438\u0430\u043d | career | d7bbce0f762d": "CARDS_FOUND"
     },
     "page_cache_hits": 1,
-    "elapsed_seconds": 163,
+    "elapsed_seconds": 397,
     "outcomes": {
       "POSSIBLE_MATCH": 0,
       "UNKNOWN": 9,
-      "REVIEW_3_PLUS": 15,
+      "REVIEW_3_PLUS": 16,
       "CLOSED": 0
     },
     "avito": {
-      "at": "2026-12-09T18:49:05.201201+00:00",
-      "cards": 150,
+      "at": "2026-12-10T19:02:01.713290+00:00",
+      "cards": 154,
       "sent": 0,
       "held": 3,
       "closed": 0,
       "errors": 1,
       "status": "PARTIAL",
-      "elapsed_seconds": 122,
+      "elapsed_seconds": 230,
       "cache_hits": 0
     }
   },
