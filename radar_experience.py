@@ -28,29 +28,43 @@ def experience(text):
                 return 'REVIEW_3_PLUS',m.group(0)
             found.append(years)
     if found: return 'POSSIBLE_MATCH',f'{max(found):g} years'
-    if re.search(r'без опыта|опыт не обязателен|no experience required',text): return 'POSSIBLE_MATCH','0 years'
+    if re.search(r'без опыта|опыт(?: работы)? (?:не обязателен|не требуется)|no (?:prior |previous )?experience (?:is )?required',text): return 'POSSIBLE_MATCH','0 years'
     return 'UNKNOWN','Optional experience only' if optional else 'No reliable evidence'
 
 
-HEADER=re.compile(r'^(?:опыт(?: работы)?\s*[:—-]?\s*)?(?:от|не менее|не меньше|более|больше|свыше|at least|minimum|more than|over)\s+|^(?:без опыта|no experience required)$',re.I)
+# Accept an exact, explicitly scoped experience label, including ranges without
+# "от". A bare duration is allowed only in a dedicated experience field, never
+# as an arbitrary page fragment.
+BOUND=r'(?:от|не менее|не меньше|более|больше|свыше|at least|minimum|more than|over)'
+LABEL_PREFIX=r'(?:опыт(?: работы)?|(?:work |professional )?experience)\s*[:—-]?\s*'
+NO_EXPERIENCE=re.compile(r'^(?:без опыта|опыт(?: работы)? (?:не обязателен|не требуется)|no (?:prior |previous )?experience (?:is )?required)$',re.I)
+LABEL=re.compile(r'^(?:'+LABEL_PREFIX+r')?(?:'+BOUND+r'\s+)?'+DURATION.pattern+r'(?:\s+до\s+'+NUM+r'\s+(?:лет|год(?:а|ов)?|years?))?\s*$',re.I)
+HEADER=re.compile(r'^(?:'+LABEL_PREFIX+r'|'+BOUND+r'\s+)',re.I)
+
+def explicit_duration_label(value):
+    """Parse only a complete experience label; caller must establish its scope."""
+    label=re.sub(r'\s+',' ',str(value or '')).strip().lower().replace('ё','е')
+    if NO_EXPERIENCE.fullmatch(label):
+        return 'POSSIBLE_MATCH','0 years'
+    if not LABEL.fullmatch(label):
+        return 'UNKNOWN','No reliable evidence'
+    return experience('опыт '+label)
+
 def header_experience(chunks, title):
-    """Use only exact duration labels near the actual vacancy heading."""
+    """Use only exact experience labels near the actual vacancy heading."""
     clean=[re.sub(r'\s+',' ',str(c)).strip().lower().replace('ё','е') for c in chunks if str(c).strip()]
     title=re.sub(r'\s+',' ',title).strip().lower().replace('ё','е')
     start=next((i for i,c in enumerate(clean) if c==title),None)
     if start is None: return 'UNKNOWN','No verified heading'
     found=[]
-    for i in range(start+1,min(start+13,len(clean))):
-        for width in range(1,4):
+    stop=min(start+13,len(clean))
+    for i in range(start+1,stop):
+        for width in range(1,min(3,stop-i)+1):
             label=' '.join(clean[i:i+width])
             if len(label)>75: continue
-            if label in ('без опыта','no experience required'): found.append(('POSSIBLE_MATCH','0 years')); continue
-            if not HEADER.search(label): continue
-            m=DURATION.search(label)
-            if not m: continue
-            # Header labels must contain only a duration or duration range.
-            if not re.fullmatch(r'\s*(?:опыт(?: работы)?\s*[:—-]?\s*)?(?:от|не менее|не меньше|более|больше|свыше|at least|minimum|more than|over)\s+'+DURATION.pattern+r'(?:\s+до\s+'+NUM+r'\s+(?:лет|год(?:а|ов)?|years?))?\s*',label,re.I): continue
-            found.append(experience('опыт '+label))
+            if not (HEADER.search(label) or NO_EXPERIENCE.fullmatch(label)): continue
+            result=explicit_duration_label(label)
+            if result[0]!='UNKNOWN': found.append(result)
     return combine_experience(*found)
 
 def combine_experience(*results):
