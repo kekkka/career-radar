@@ -52,8 +52,12 @@ def explicit_duration_label(value):
     n=match.group('n')
     years=WORDS[n] if n in WORDS else float(n.replace(',','.'))
     if match.group('unit').startswith(('месяц','month')): years/=12
-    prefix=label[:match.start('n')]
-    if years>2 or (years==2 and re.search(r'(?:(?<!не )более|свыше|(?<!не )больше|more than|over)\s*
+    prefix=label[:match.start('n')].strip()
+    strict=prefix.endswith(('более','свыше','больше','more than','over')) and not prefix.endswith(('не более','не больше'))
+    if years>2 or (years==2 and strict):
+        return 'REVIEW_3_PLUS',match.group(0)
+    return 'POSSIBLE_MATCH',f'{years:g} years'
+
 
 def header_experience(chunks, title):
     """Use only exact experience labels near the actual vacancy heading."""
