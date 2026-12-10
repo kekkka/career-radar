@@ -17,7 +17,8 @@ def experience(text):
         # parenthetical containing a duration or explicit experience cue.
         clause=re.sub(r'\([^()]*\)',lambda m: m.group(0) if DURATION.search(m.group(0)) or re.search(r'опыт|стаж|experience|желательно|preferred|плюсом|преимуществом',m.group(0),re.I) else ' ',clause)
         clause=re.sub(r'(?<=\d)[-–—](?:х|ти|и)(?=\s+(?:лет|год|месяц))','',clause)
-        clause=re.sub(r'(?<=\w)/(?=\w)',' ',clause)
+        clause=re.sub(r'(?<=\w)\s*/\s*(?=\w)',' ',clause)
+        clause=re.sub(r'(?<=[a-zа-я])[-–—](?=[a-zа-я])',' ',clause)
         clause=re.sub(r'\b(опыт(?: работы)?|experience)\s*:\s*',r'\1 ',clause)
         clause=re.sub(r'\s+',' ',clause).strip()
         for m in DURATION.finditer(clause):
