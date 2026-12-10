@@ -34,5 +34,30 @@ class ExperienceRangeTests(unittest.TestCase):
         self.assertEqual(experience('Опыт от 3 лет будет преимуществом')[0], 'UNKNOWN')
 
 
+    def test_role_variants_and_parenthetical_domains(self):
+        for text in (
+            'Опыт работы Product Manager / Product Owner от 2 лет',
+            'Опыт развития цифровых продуктов (маркетплейсы, e-commerce) от 2 лет',
+            'Опыт от 2-х лет',
+        ):
+            with self.subTest(text=text):
+                self.assertEqual(experience(text)[0], 'POSSIBLE_MATCH')
+
+    def test_real_employer_requirement_patterns(self):
+        # Paraphrased public Cian and Aviasales requirements, 2026-12-10.
+        for text in (
+            'Имеет опыт работы в роли продуктового/data аналитика в цифровых продуктах (онлайн-сервисы, e-commerce, маркетплейсы) от 3 лет',
+            'Опыт продуктового или data-аналитика в цифровых продуктах от 3 лет',
+            'Опыт в роли аналитика данных/продуктового аналитика от 4-5 лет',
+            'Опыт от 3-х лет',
+        ):
+            with self.subTest(text=text):
+                self.assertEqual(experience(text)[0], 'REVIEW_3_PLUS')
+
+    def test_required_and_optional_are_distinct(self):
+        self.assertEqual(experience('Опыт от 2 лет; опыт от 3 лет будет преимуществом')[0], 'POSSIBLE_MATCH')
+        self.assertEqual(experience('Компания работает 2 года')[0], 'UNKNOWN')
+
+
 if __name__ == '__main__':
     unittest.main()
