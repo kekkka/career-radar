@@ -54,8 +54,8 @@ def posting_experience(postings):
                 result.append(('REVIEW_3_PLUS' if n>24 else 'POSSIBLE_MATCH',f'{n/12:g} years'))
             except (TypeError,ValueError): continue
         elif isinstance(x,str):
-            from radar_experience import experience
-            result.append(experience(x))
+            from radar_experience import experience, explicit_duration_label
+            result.extend((experience(x), explicit_duration_label(x)))
     from radar_experience import combine_experience
     return combine_experience(*result)
 
