@@ -1587,7 +1587,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929317,
+      "timestamp": 1797067332,
       "revision": 14
     },
     "2ed07aa0-f11f-408a-a7f6-ef340aabfbbc": {
@@ -1899,7 +1899,7 @@
       "revision": 14
     },
     "bdaeaaa4-cecd-47e7-b169-7010d0a66053": {
-      "title": "Аналитик данных в команду Антифрода",
+      "title": "Аналитик данных в команду антифрода",
       "role": null,
       "state": "UNKNOWN",
       "evidence": "No reliable evidence",
@@ -1910,7 +1910,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796410492,
+      "timestamp": 1797067274,
       "revision": 14
     },
     "2b01c42a-0de3-4587-b0c7-cf49e5f7ab5e": {
@@ -1925,7 +1925,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796410496,
+      "timestamp": 1797067278,
       "revision": 14
     },
     "b74bb06d-d8bc-4dbe-878e-a3952b62ac46": {
@@ -2375,7 +2375,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796410518,
+      "timestamp": 1797067282,
       "revision": 14
     },
     "f20b5b5b-dc8d-4d60-a30b-5330cd1121bf": {
@@ -2390,7 +2390,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796410866,
+      "timestamp": 1797067328,
       "revision": 14
     },
     "9d8e3814-b6de-4cf3-9c8e-2de4237005ef": {
@@ -2514,7 +2514,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929256,
+      "timestamp": 1797067286,
       "revision": 14
     },
     "6b9a12a9-25b6-4fb8-8fee-011f82758082": {
@@ -2529,7 +2529,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929264,
+      "timestamp": 1797067294,
       "revision": 14
     },
     "8e11027b-f817-48c1-b3c9-1cb4fe74f52b": {
@@ -2668,7 +2668,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929182,
+      "timestamp": 1797067270,
       "revision": 14
     },
     "b848a7d8-bcda-45c6-9783-75d8fe28ae57": {
@@ -2683,7 +2683,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929260,
+      "timestamp": 1797067290,
       "revision": 14
     },
     "7d341d37-ce08-456a-9093-b9f07bf3b793": {
@@ -2698,7 +2698,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929279,
+      "timestamp": 1797067309,
       "revision": 14
     },
     "ba297157-054f-46a5-ae35-72529e499a93": {
@@ -2713,7 +2713,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929283,
+      "timestamp": 1797067313,
       "revision": 14
     },
     "50173d5e-fe01-401d-aa21-e9930aee99c3": {
@@ -2728,7 +2728,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929294,
+      "timestamp": 1797067320,
       "revision": 14
     },
     "8a897f8d-2b0d-446a-b8fb-0fa388a6fc15": {
@@ -2758,7 +2758,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929321,
+      "timestamp": 1797067336,
       "revision": 14
     },
     "1acc7036-04dc-45e7-8fe9-2c9b9e0a73a9": {
@@ -2803,7 +2803,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929268,
+      "timestamp": 1797067297,
       "revision": 14
     },
     "31b85d60-0b25-45bd-bde7-b9082d527070": {
@@ -2818,7 +2818,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929272,
+      "timestamp": 1797067301,
       "revision": 14
     },
     "590c73e8-0439-46bd-a685-48c8a1f66764": {
@@ -2833,7 +2833,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929275,
+      "timestamp": 1797067305,
       "revision": 14
     },
     "c0af64cc-8f92-449c-972d-5bc98afe5bea": {
@@ -2863,7 +2863,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796929291,
+      "timestamp": 1797067317,
       "revision": 14
     },
     "321609c1-a488-4b37-a22e-821164853ace": {
@@ -2884,14 +2884,14 @@
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-11T18:03:39.441029+00:00",
+    "at": "2026-12-12T09:22:16.354453+00:00",
     "cards": 150,
     "sent": 0,
     "held": 3,
     "closed": 0,
     "errors": 1,
     "status": "PARTIAL",
-    "elapsed_seconds": 457,
+    "elapsed_seconds": 142,
     "cache_hits": 0
   }
 }
