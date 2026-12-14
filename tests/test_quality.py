@@ -43,3 +43,8 @@ class QualityTests(unittest.TestCase):
         self.assertIn('Новых вакансий: 1',report)
         self.assertNotIn('LinkedIn',report)
         self.assertNotIn('NO_CARDS_UNVERIFIED',report)
+
+    def test_missing_expected_employer(self):
+        report=daily_message({'day':'2026-12-02','runs':1,'sent':0,'duplicates':0,'retries':0,'last_scan_at':'2026-12-02T10:00:00+00:00','expected_employers':['Яндекс','Точка'],'latest_health':{'Яндекс | a':'CARDS_FOUND'}})
+        self.assertIn('Не проверены: Точка',report)
+        self.assertIn('2026-12-02T10:00:00+00:00',report)

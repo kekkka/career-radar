@@ -6,8 +6,6 @@ on:
         description: 'Send notifications (otherwise dry run)'
         type: boolean
         default: false
-  schedule:
-    - cron: '7,37 * * * *'
 permissions:
   contents: write
 concurrency:
@@ -393,6 +391,7 @@ jobs:
           categories={x for x in all_links if re.fullmatch(r'/publications/[^/]+/',urlparse(x).path)}
           vacancies={x for x in all_links if PAT.fullmatch(urlparse(x).path)}
           errors=0
+          delivery_errors=0
           for category in sorted(categories):
               try:
                   final,body,p=get_page(category)
@@ -458,14 +457,15 @@ jobs:
                   telegram_api('sendMessage',{'chat_id':os.environ['TELEGRAM_CHAT_ID'],'text':message,'parse_mode':'HTML','disable_web_page_preview':True,'reply_markup':{'inline_keyboard':[[{'text':'Открыть вакансию','url':url}]]}})
                   sent.add(job_id); save(); delivered+=1; time.sleep(1)
               except Exception as e:
-                  errors+=1; print('NOTIFICATION ERROR:',type(e).__name__)
+                  errors+=1; delivery_errors+=1; print('NOTIFICATION ERROR:',type(e).__name__)
           print('HELD FOR EXPERIENCE REVIEW:',held)
           print('New notifications:',delivered)
           print('Errors:',errors)
           record_diagnostics(len(vacancies),delivered,held,closed,errors,'PARTIAL' if errors else 'CARDS_FOUND')
           print('PAGE CACHE HITS:',get_page.cache_info().hits)
           print('MONITOR COMPLETED')
-          if errors: raise SystemExit(1)
+          if errors: print('::warning::Avito coverage partial; see diagnostics for failed sources/cards')
+          if delivery_errors: raise SystemExit(1)
           PY
       - name: Save vacancy history
         if: always() && (github.event_name == 'schedule' || inputs.send_notifications)
