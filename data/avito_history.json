@@ -1587,7 +1587,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173919,
+      "timestamp": 1797290131,
       "revision": 14
     },
     "2ed07aa0-f11f-408a-a7f6-ef340aabfbbc": {
@@ -2420,7 +2420,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796679665,
+      "timestamp": 1797290071,
       "revision": 14
     },
     "92306415-5eab-4c15-92bc-a961e5f5799f": {
@@ -2435,7 +2435,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1796679669,
+      "timestamp": 1797290083,
       "revision": 14
     },
     "6a7416bc-340e-4f56-8f74-4ea0a71af551": {
@@ -2514,7 +2514,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173876,
+      "timestamp": 1797290087,
       "revision": 14
     },
     "6b9a12a9-25b6-4fb8-8fee-011f82758082": {
@@ -2529,7 +2529,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173883,
+      "timestamp": 1797290095,
       "revision": 14
     },
     "8e11027b-f817-48c1-b3c9-1cb4fe74f52b": {
@@ -2668,7 +2668,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173872,
+      "timestamp": 1797290068,
       "revision": 14
     },
     "b848a7d8-bcda-45c6-9783-75d8fe28ae57": {
@@ -2683,7 +2683,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173880,
+      "timestamp": 1797290091,
       "revision": 14
     },
     "7d341d37-ce08-456a-9093-b9f07bf3b793": {
@@ -2698,7 +2698,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173899,
+      "timestamp": 1797290111,
       "revision": 14
     },
     "ba297157-054f-46a5-ae35-72529e499a93": {
@@ -2713,7 +2713,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173903,
+      "timestamp": 1797290115,
       "revision": 14
     },
     "50173d5e-fe01-401d-aa21-e9930aee99c3": {
@@ -2728,7 +2728,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173911,
+      "timestamp": 1797290122,
       "revision": 14
     },
     "8a897f8d-2b0d-446a-b8fb-0fa388a6fc15": {
@@ -2758,7 +2758,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173923,
+      "timestamp": 1797290135,
       "revision": 14
     },
     "1acc7036-04dc-45e7-8fe9-2c9b9e0a73a9": {
@@ -2803,7 +2803,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173887,
+      "timestamp": 1797290099,
       "revision": 14
     },
     "31b85d60-0b25-45bd-bde7-b9082d527070": {
@@ -2818,7 +2818,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173891,
+      "timestamp": 1797290103,
       "revision": 14
     },
     "590c73e8-0439-46bd-a685-48c8a1f66764": {
@@ -2833,7 +2833,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173895,
+      "timestamp": 1797290106,
       "revision": 14
     },
     "c0af64cc-8f92-449c-972d-5bc98afe5bea": {
@@ -2863,7 +2863,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797173907,
+      "timestamp": 1797290119,
       "revision": 14
     },
     "321609c1-a488-4b37-a22e-821164853ace": {
@@ -2880,18 +2880,78 @@
       "internal": true,
       "timestamp": 1797226585,
       "revision": 14
+    },
+    "1c139df4-1867-4b17-9273-b9b2d55fd91a": {
+      "title": "Стажёр-исследователь в области машинного обучения",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1797290076,
+      "revision": 14
+    },
+    "68278e1e-ca5b-4425-b52b-c8542ba027cc": {
+      "title": "DS-инженер в команду Sellers Platform",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1797290080,
+      "revision": 14
+    },
+    "790a97ad-34a2-48e0-8ed6-4470dcc9def3": {
+      "title": "Руководитель продуктового направления юнита рекламного кабинета Авито Рекламы",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1797290139,
+      "revision": 14
+    },
+    "f5fb03a3-3faf-4702-9a04-bb7fc495a374": {
+      "title": "Ведущий продакт-менеджер в команду кросс-категорийных продуктов",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1797290143,
+      "revision": 14
     }
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-14T05:39:47.002881+00:00",
-    "cards": 150,
+    "at": "2026-12-14T23:15:43.104596+00:00",
+    "cards": 147,
     "sent": 0,
     "held": 3,
     "closed": 0,
     "errors": 1,
     "status": "PARTIAL",
-    "elapsed_seconds": 471,
+    "elapsed_seconds": 156,
     "cache_hits": 0
   }
 }
