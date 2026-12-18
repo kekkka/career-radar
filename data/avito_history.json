@@ -1587,7 +1587,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516547,
+      "timestamp": 1797605627,
       "revision": 14
     },
     "2ed07aa0-f11f-408a-a7f6-ef340aabfbbc": {
@@ -2514,7 +2514,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516501,
+      "timestamp": 1797605576,
       "revision": 14
     },
     "6b9a12a9-25b6-4fb8-8fee-011f82758082": {
@@ -2529,7 +2529,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516508,
+      "timestamp": 1797605584,
       "revision": 14
     },
     "8e11027b-f817-48c1-b3c9-1cb4fe74f52b": {
@@ -2668,7 +2668,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516489,
+      "timestamp": 1797605560,
       "revision": 14
     },
     "b848a7d8-bcda-45c6-9783-75d8fe28ae57": {
@@ -2683,7 +2683,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516505,
+      "timestamp": 1797605580,
       "revision": 14
     },
     "7d341d37-ce08-456a-9093-b9f07bf3b793": {
@@ -2698,7 +2698,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516524,
+      "timestamp": 1797605601,
       "revision": 14
     },
     "ba297157-054f-46a5-ae35-72529e499a93": {
@@ -2713,7 +2713,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516532,
+      "timestamp": 1797605610,
       "revision": 14
     },
     "50173d5e-fe01-401d-aa21-e9930aee99c3": {
@@ -2728,7 +2728,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516539,
+      "timestamp": 1797605618,
       "revision": 14
     },
     "8a897f8d-2b0d-446a-b8fb-0fa388a6fc15": {
@@ -2758,7 +2758,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516551,
+      "timestamp": 1797605631,
       "revision": 14
     },
     "1acc7036-04dc-45e7-8fe9-2c9b9e0a73a9": {
@@ -2803,7 +2803,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516512,
+      "timestamp": 1797605589,
       "revision": 14
     },
     "31b85d60-0b25-45bd-bde7-b9082d527070": {
@@ -2818,7 +2818,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516516,
+      "timestamp": 1797605593,
       "revision": 14
     },
     "590c73e8-0439-46bd-a685-48c8a1f66764": {
@@ -2833,7 +2833,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516520,
+      "timestamp": 1797605597,
       "revision": 14
     },
     "c0af64cc-8f92-449c-972d-5bc98afe5bea": {
@@ -2863,7 +2863,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516535,
+      "timestamp": 1797605614,
       "revision": 14
     },
     "321609c1-a488-4b37-a22e-821164853ace": {
@@ -2893,7 +2893,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516493,
+      "timestamp": 1797605564,
       "revision": 14
     },
     "68278e1e-ca5b-4425-b52b-c8542ba027cc": {
@@ -2908,7 +2908,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516497,
+      "timestamp": 1797605568,
       "revision": 14
     },
     "790a97ad-34a2-48e0-8ed6-4470dcc9def3": {
@@ -2923,7 +2923,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516555,
+      "timestamp": 1797605635,
       "revision": 14
     },
     "f5fb03a3-3faf-4702-9a04-bb7fc495a374": {
@@ -2938,7 +2938,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516559,
+      "timestamp": 1797605639,
       "revision": 14
     },
     "4702bdc2-9b64-463b-be27-b9ce3baa2f35": {
@@ -3103,7 +3103,7 @@
         false
       ],
       "internal": true,
-      "timestamp": 1797516528,
+      "timestamp": 1797605606,
       "revision": 14
     },
     "212fc396-dcb5-4423-acdb-d425c69b1246": {
@@ -3120,18 +3120,33 @@
       "internal": true,
       "timestamp": 1797534000,
       "revision": 14
+    },
+    "a7412913-8c06-4ebd-9302-876d7a8b9aef": {
+      "title": "Старший DS инженер в команду рекомендаций",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1797605572,
+      "revision": 14
     }
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-18T07:59:23.509734+00:00",
-    "cards": 148,
+    "at": "2026-12-18T14:53:59.477583+00:00",
+    "cards": 147,
     "sent": 0,
     "held": 3,
     "closed": 0,
     "errors": 1,
     "status": "PARTIAL",
-    "elapsed_seconds": 90,
+    "elapsed_seconds": 169,
     "cache_hits": 0
   }
 }
