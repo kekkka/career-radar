@@ -3124,14 +3124,14 @@
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-18T02:03:12.298343+00:00",
+    "at": "2026-12-18T07:59:23.509734+00:00",
     "cards": 148,
     "sent": 0,
     "held": 3,
     "closed": 0,
     "errors": 1,
     "status": "PARTIAL",
-    "elapsed_seconds": 81,
+    "elapsed_seconds": 90,
     "cache_hits": 0
   }
 }
