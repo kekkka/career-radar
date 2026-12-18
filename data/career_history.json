@@ -9,7 +9,7 @@
   "telegram_offset": 218597076,
   "diagnostics": {
     "day": "2026-12-18",
-    "runs": 1,
+    "runs": 2,
     "sent": 0,
     "duplicates": 0,
     "retries": 0,
@@ -28,22 +28,22 @@
       "\u0426\u0438\u0430\u043d | career | d7bbce0f762d": "CARDS_FOUND"
     },
     "page_cache_hits": 0,
-    "elapsed_seconds": 173,
+    "elapsed_seconds": 169,
     "outcomes": {
       "POSSIBLE_MATCH": 0,
-      "UNKNOWN": 10,
+      "UNKNOWN": 5,
       "REVIEW_3_PLUS": 17,
       "CLOSED": 0
     },
     "avito": {
-      "at": "2026-12-17T22:45:54.544099+00:00",
+      "at": "2026-12-18T02:03:12.298343+00:00",
       "cards": 148,
       "sent": 0,
       "held": 3,
       "closed": 0,
       "errors": 1,
       "status": "PARTIAL",
-      "elapsed_seconds": 151,
+      "elapsed_seconds": 81,
       "cache_hits": 0
     }
   },
