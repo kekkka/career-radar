@@ -3154,14 +3154,14 @@
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-20T23:54:51.881780+00:00",
+    "at": "2026-12-21T05:06:08.125628+00:00",
     "cards": 147,
     "sent": 0,
     "held": 3,
     "closed": 0,
     "errors": 1,
     "status": "PARTIAL",
-    "elapsed_seconds": 439,
+    "elapsed_seconds": 82,
     "cache_hits": 0
   }
 }
