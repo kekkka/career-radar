@@ -9,7 +9,7 @@
   "telegram_offset": 218597076,
   "diagnostics": {
     "day": "2026-12-22",
-    "runs": 3,
+    "runs": 4,
     "sent": 0,
     "duplicates": 0,
     "retries": 4,
@@ -18,17 +18,17 @@
       "\u042f\u043d\u0434\u0435\u043a\u0441 | career | ac39334bb78d": "CARDS_FOUND",
       "\u042f\u043d\u0434\u0435\u043a\u0441 | career | 8fe1799d2b55": "CARDS_FOUND",
       "\u042f\u043d\u0434\u0435\u043a\u0441 | career | d11c130f38ab": "CARDS_FOUND",
-      "\u0412\u043a\u0443\u0441\u0412\u0438\u043b\u043b | career | 80b81e78a271": "CARDS_FOUND",
+      "\u0412\u043a\u0443\u0441\u0412\u0438\u043b\u043b | career | 80b81e78a271": "ERROR",
       "Dodo Brands | career | 0d7f741ec106": "ERROR",
       "Dodo Brands | career | 75551ad5ce29": "NO_CARDS_UNVERIFIED",
       "Dodo Brands | career | 01eeefc50259": "NO_CARDS_UNVERIFIED",
       "Dodo Brands | career | 53a8eef8acb0": "NO_CARDS_UNVERIFIED",
       "\u0410\u0432\u0438\u0430\u0441\u0435\u0439\u043b\u0441 | career | dd72c88f61d2": "CARDS_FOUND",
-      "\u0426\u0438\u0430\u043d | career | e81987fc685f": "ERROR",
+      "\u0426\u0438\u0430\u043d | career | e81987fc685f": "NO_CARDS_UNVERIFIED",
       "\u0426\u0438\u0430\u043d | career | d7bbce0f762d": "CARDS_FOUND"
     },
     "page_cache_hits": 0,
-    "elapsed_seconds": 314,
+    "elapsed_seconds": 190,
     "outcomes": {
       "POSSIBLE_MATCH": 0,
       "UNKNOWN": 11,
@@ -36,16 +36,16 @@
       "CLOSED": 0
     },
     "avito": {
-      "at": "2026-12-22T10:00:51.494670+00:00",
-      "cards": 137,
+      "at": "2026-12-22T17:30:08.139797+00:00",
+      "cards": 136,
       "sent": 0,
       "held": 3,
       "closed": 0,
       "errors": 1,
       "status": "PARTIAL",
-      "elapsed_seconds": 100,
+      "elapsed_seconds": 102,
       "cache_hits": 0
     }
   },
-  "daily_report_sent": "2026-12-20"
+  "daily_report_sent": "2026-12-22"
 }
