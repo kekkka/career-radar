@@ -3180,18 +3180,78 @@
       "internal": true,
       "timestamp": 1797960592,
       "revision": 14
+    },
+    "befc07b0-3240-438b-86dc-1d0051b36cd5": {
+      "title": "Эксперт по учёту продуктовых инициатив",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1798045849,
+      "revision": 14
+    },
+    "4af20392-c9ce-42f5-9273-a1204ee26924": {
+      "title": "Руководитель направления по развитию талантов",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1798045853,
+      "revision": 14
+    },
+    "9f5dd99b-2c66-4b27-ac32-df361987eb42": {
+      "title": "Специалист по контролю за сделками «Партнёрский канал»",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1798045857,
+      "revision": 14
+    },
+    "75415de7-15f4-4c57-9af4-785faa4cfe9f": {
+      "title": "Менеджер по планированию",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1798045861,
+      "revision": 14
     }
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-23T09:53:19.045704+00:00",
-    "cards": 127,
+    "at": "2026-12-23T17:11:01.262256+00:00",
+    "cards": 123,
     "sent": 0,
     "held": 3,
     "closed": 0,
     "errors": 0,
     "status": "CARDS_FOUND",
-    "elapsed_seconds": 442,
+    "elapsed_seconds": 106,
     "cache_hits": 0
   }
 }
