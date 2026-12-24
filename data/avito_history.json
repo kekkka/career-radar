@@ -3240,18 +3240,33 @@
       "internal": true,
       "timestamp": 1798045861,
       "revision": 14
+    },
+    "2cce2810-f359-4fe6-b2f1-4f75610fe6db": {
+      "title": "Специалист по подбору персонала в команду продукта",
+      "role": null,
+      "state": "UNKNOWN",
+      "evidence": "No reliable evidence",
+      "ranking": [
+        0,
+        [],
+        [],
+        false
+      ],
+      "internal": true,
+      "timestamp": 1798103704,
+      "revision": 14
     }
   },
   "sent": [],
   "diagnostics": {
-    "at": "2026-12-24T02:28:36.890479+00:00",
+    "at": "2026-12-24T09:15:04.158603+00:00",
     "cards": 123,
     "sent": 0,
     "held": 3,
     "closed": 0,
     "errors": 0,
     "status": "CARDS_FOUND",
-    "elapsed_seconds": 129,
+    "elapsed_seconds": 92,
     "cache_hits": 0
   }
 }
