@@ -76,6 +76,8 @@ def daily_message(stats):
            'Новых вакансий: '+str(stats['sent']),
            'Повторов исключено: '+str(stats['duplicates']),
            'Проходов за день: '+str(stats['runs'])]
+    if stats.get('last_scan_at'):
+        lines.append('Последняя полная попытка поиска: '+stats['last_scan_at'])
     outcomes=stats.get('outcomes',{})
     if outcomes:
         lines.extend(['Последний проход: стаж выше лимита — '+str(outcomes.get('REVIEW_3_PLUS',0))+'; не подтверждены требования или актуальность — '+str(outcomes.get('UNKNOWN',0))])
@@ -87,5 +89,7 @@ def daily_message(stats):
     if available: lines.append('✅ Карточки получены: '+', '.join(available))
     if limited: lines.append('⚠️ Частичная проверка: '+', '.join(limited))
     if unavailable: lines.append('⚠️ Не удалось подтвердить покрытие: '+', '.join(unavailable))
+    missing=sorted(set(stats.get('expected_employers',[]))-set(groups))
+    if missing: lines.append('⚠️ Не проверены: '+', '.join(missing))
     lines.append('Отсутствие карточек не означает отсутствие вакансий.')
     return '\n'.join(lines)[:3900]
