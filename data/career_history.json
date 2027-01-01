@@ -9,7 +9,7 @@
   "telegram_offset": 218597076,
   "diagnostics": {
     "day": "2027-01-01",
-    "runs": 1,
+    "runs": 2,
     "sent": 0,
     "duplicates": 0,
     "retries": 0,
@@ -24,11 +24,11 @@
       "Dodo Brands | career | 01eeefc50259": "NO_CARDS_UNVERIFIED",
       "Dodo Brands | career | 53a8eef8acb0": "NO_CARDS_UNVERIFIED",
       "\u0410\u0432\u0438\u0430\u0441\u0435\u0439\u043b\u0441 | career | dd72c88f61d2": "CARDS_FOUND",
-      "\u0426\u0438\u0430\u043d | career | e81987fc685f": "ERROR",
+      "\u0426\u0438\u0430\u043d | career | e81987fc685f": "NO_CARDS_UNVERIFIED",
       "\u0426\u0438\u0430\u043d | career | d7bbce0f762d": "CARDS_FOUND"
     },
     "page_cache_hits": 0,
-    "elapsed_seconds": 165,
+    "elapsed_seconds": 161,
     "outcomes": {
       "POSSIBLE_MATCH": 0,
       "UNKNOWN": 10,
@@ -36,14 +36,14 @@
       "CLOSED": 0
     },
     "avito": {
-      "at": "2026-12-31T22:49:43.857309+00:00",
+      "at": "2027-01-01T03:44:33.607563+00:00",
       "cards": 107,
       "sent": 0,
       "held": 3,
       "closed": 0,
       "errors": 0,
       "status": "CARDS_FOUND",
-      "elapsed_seconds": 92,
+      "elapsed_seconds": 203,
       "cache_hits": 0
     }
   },
