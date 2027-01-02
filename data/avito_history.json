@@ -3364,14 +3364,14 @@
   },
   "sent": [],
   "diagnostics": {
-    "at": "2027-01-02T08:21:08.037479+00:00",
-    "cards": 107,
+    "at": "2027-01-02T15:43:23.372472+00:00",
+    "cards": 0,
     "sent": 0,
-    "held": 3,
+    "held": 0,
     "closed": 0,
-    "errors": 0,
-    "status": "CARDS_FOUND",
-    "elapsed_seconds": 148,
+    "errors": 1,
+    "status": "ERROR",
+    "elapsed_seconds": 75,
     "cache_hits": 0
   }
 }
